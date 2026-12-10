@@ -1,0 +1,8 @@
+venv/
+sadtalker_env/
+sadtalker_repo/
+storage/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
