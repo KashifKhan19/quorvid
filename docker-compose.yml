@@ -1,0 +1,38 @@
+# Two containers: the FastAPI backend, and an nginx container that serves the
+# built frontend and reverse-proxies /api + /media* to the backend -- so the
+# whole app is one origin from the browser's point of view (see
+# frontend/nginx.conf and backend/app/config.py's GOOGLE_OAUTH_REDIRECT_URI
+# comment for why that isn't optional -- the Google-login session cookie
+# silently breaks otherwise). Put your OWN reverse proxy (with a real TLS
+# certificate) in front of the "frontend" container's port 80 -- this compose
+# file deliberately doesn't take an opinion on TLS termination, since that
+# depends on your DNS/certificate setup.
+services:
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment:
+      # nginx is the one trusted hop in front of this backend in this exact
+      # compose topology -- see rate_limit.py / config.py's TRUST_PROXY_HEADERS
+      # comment for why this is only safe with exactly this setup.
+      - TRUST_PROXY_HEADERS=true
+    volumes:
+      - backend_storage:/app/storage
+    expose:
+      - "8420"
+    ports:
+      # The owner's private admin door: reachable only from the server itself (and so only through an SSH tunnel).
+      - "127.0.0.1:8421:8420"
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:8080:80"  # put your own TLS-terminating reverse proxy in front of this
+
+volumes:
+  backend_storage:

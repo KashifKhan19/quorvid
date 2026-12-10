@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quorvid — Turn any idea into a finished, narrated video</title>
+<meta name="description" content="Quorvid writes the script, adds a voiceover, finds visuals and burns in captions. Turn a topic or script into a finished video. Free credits to start." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0d14" />
+<link rel="canonical" href="https://quorvid.com/" />
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Quorvid" />
+<meta property="og:title" content="Quorvid — Turn any idea into a finished, narrated video" />
+<meta property="og:description" content="Script, voiceover, visuals, and synced captions — generated automatically. Free credits to start, then simple pay-as-you-go packs." />
+<meta property="og:url" content="https://quorvid.com/" />
+<meta property="og:image" content="https://quorvid.com/assets/og-image.png" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Quorvid — Turn any idea into a finished, narrated video" />
+<meta name="twitter:description" content="Script, voiceover, visuals, and synced captions — generated automatically. Free credits to start, then simple pay-as-you-go packs." />
+<meta name="twitter:image" content="https://quorvid.com/assets/og-image.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Quorvid",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Web",
+  "description": "Quorvid turns a topic or script into a fully rendered, narrated, captioned video automatically — script writing, voiceover, visual sourcing, and synced captions in one pipeline.",
+  "offers": { "@type": "AggregateOffer", "lowPrice": "4.99", "highPrice": "49.99", "priceCurrency": "USD", "offerCount": "3" },
+  "url": "https://quorvid.com/"
+}
+</script>
+<!-- seo:home-ld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Quorvid",
+  "url": "https://quorvid.com",
+  "logo": "https://quorvid.com/assets/apple-touch-icon.png",
+  "email": "support@quorvid.com"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Quorvid",
+  "url": "https://quorvid.com"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need any other accounts or API keys?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Quorvid is one account: sign in with Google, use your free credits, and buy a credit pack when you need more. Voices, visuals and AI generation are all included — there's nothing else to sign up for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use my own script instead of generating one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — paste your own script directly and Quorvid handles voiceover, visuals, and captions around it instead of writing one for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What video lengths and formats are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any length — longer scripts are automatically written and assembled in chunks. Export in 9:16 (Shorts/Reels), 16:9 (YouTube), or 1:1 (feed posts), and render extra ratios from the same job."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which languages does the voiceover support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "75 languages, including right-to-left scripts like Urdu and Arabic — with visuals automatically retimed to match the translated narration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I batch-generate more than one video at a time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — Mass Produce takes a list of up to 50 topics or scripts and renders them all, downloadable together as a single ZIP once finished."
+      }
+    }
+  ]
+}
+</script>
+  <script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3,7.5 L3,3 L7.5,3" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,3 L21,3 L21,7.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3,16.5 L3,21 L7.5,21" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,21 L21,21 L21,16.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><polygon points="9.5,8.3 9.5,15.7 16.7,12" fill="#fff"/></svg></span>Quorvid</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" data-app-link class="btn btn-ghost">Sign in</a>
+      <a href="#" data-app-link class="btn btn-primary">Get started</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero container">
+    <span class="eyebrow" data-reveal>✨ Script to screen, automatically</span>
+    <h1 data-reveal="1">Turn any idea into a <span class="accent-text">finished, narrated video</span></h1>
+    <p class="hero-sub" data-reveal="2">
+      Give Quorvid a topic — or your own script — and it writes the narration, generates the voiceover,
+      sources matching visuals, and burns in synced captions. One pipeline, any length, any aspect ratio.
+    </p>
+    <div class="hero-actions" data-reveal="3">
+      <a href="#" data-app-link class="btn btn-primary btn-lg">Start creating — free credits</a>
+      <a href="/how-it-works/" class="btn btn-secondary btn-lg">Watch the 1-minute demo</a>
+    </div>
+    <p class="hero-note" data-reveal="4">Free credits when you sign up. No subscription — pay only for what you make.</p>
+
+    <div class="trust-strip" data-reveal>
+      <div class="trust-item"><div class="num">9:16 · 16:9 · 1:1</div><div class="label">Every export ratio</div></div>
+      <div class="trust-item"><div class="num">Many languages</div><div class="label">Translate &amp; dub</div></div>
+      <div class="trust-item"><div class="num">No subscription</div><div class="label">Pay as you go</div></div>
+      <div class="trust-item"><div class="num">Up to 50</div><div class="label">Videos per batch</div></div>
+    </div>
+
+    <!-- Illustrative product preview (not an actual screenshot) -->
+    <div class="mockup-frame" data-reveal>
+      <div class="mockup-titlebar">
+        <span class="mockup-dot"></span><span class="mockup-dot"></span><span class="mockup-dot"></span>
+      </div>
+      <div class="mockup-body">
+        <div>
+          <div class="mockup-field w-50" style="height:16px; margin-bottom:16px;"></div>
+          <div class="mockup-field w-90"></div>
+          <div class="mockup-field w-70"></div>
+          <div class="mockup-pill-row">
+            <span class="mockup-pill active">Explainer</span>
+            <span class="mockup-pill">History</span>
+            <span class="mockup-pill">Story</span>
+            <span class="mockup-pill">Listicle</span>
+          </div>
+          <div class="mockup-field w-50"></div>
+          <div class="mockup-field w-70"></div>
+        </div>
+        <div class="mockup-preview">
+          <div class="mockup-caption"></div>
+          <div class="mockup-caption short"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2>Everything between an idea and a finished video</h2>
+        <p>Every piece of the pipeline runs on its own — write, narrate, source visuals, and caption — so nothing blocks the next.</p>
+      </div>
+      <div class="feature-grid">
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3>AI script writing</h3>
+          <p>Give it a topic and it writes a structured narration — or paste your own script and skip straight to production.</p>
+        </div>
+
+        <div class="feature-card" data-reveal="1">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"/></svg>
+          </div>
+          <h3>Natural voiceovers</h3>
+          <p>Natural-sounding AI voices in many languages, from calm explainers to energetic storytelling.</p>
+        </div>
+
+        <div class="feature-card" data-reveal="2">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg>
+          </div>
+          <h3>Synced karaoke captions</h3>
+          <p>Word-level timed captions burned in automatically, with a choice of caption styles — or export .srt / .vtt directly.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+          </div>
+          <h3>Smart visual sourcing</h3>
+          <p>Stock footage, AI-generated images, or real photos — with face-aware cropping and Ken Burns motion applied automatically.</p>
+        </div>
+
+        <div class="feature-card" data-reveal="1">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <h3>Mass production</h3>
+          <p>Queue up to 50 videos from a list of topics or scripts, then download the whole finished batch as one ZIP.</p>
+        </div>
+
+        <div class="feature-card" data-reveal="2">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 1 1 12 2"/><path d="M22 2l-9 9-4-4"/></svg>
+          </div>
+          <h3>Shorts from any video</h3>
+          <p>Upload a long video and Quorvid transcribes it, finds the hook-worthy moments, and cuts standalone vertical shorts.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>
+          </div>
+          <h3>Translate &amp; dub</h3>
+          <p>Re-voice a video into 75 languages — including right-to-left scripts — with visuals retimed to the new speech.</p>
+        </div>
+
+        <div class="feature-card" data-reveal="1">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M7 3v18M17 3v18M2 9h5M2 15h5M17 9h5M17 15h5"/></svg>
+          </div>
+          <h3>AI images &amp; video clips</h3>
+          <p>Generate images in any aspect ratio, add AI thumbnails, upscale or cut out backgrounds — and turn a still into a short AI video clip.</p>
+        </div>
+
+        <div class="feature-card" data-reveal="2">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+          </div>
+          <h3>Brand kits &amp; templates</h3>
+          <p>Save your logo, voice, music style, and outro once — apply it to every future video in one click.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>From idea to export in three steps</h2>
+        <p>No editing timeline, no manual syncing — Quorvid assembles every piece for you.</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal>
+          <div class="step-num">1</div>
+          <h3>Describe your video</h3>
+          <p>Type a topic, question, or story premise — or paste a script you've already written.</p>
+        </div>
+        <div class="step" data-reveal="1">
+          <div class="step-num">2</div>
+          <h3>Quorvid builds it</h3>
+          <p>Script, voiceover, visuals, background music, and synced captions are assembled automatically.</p>
+        </div>
+        <div class="step" data-reveal="2">
+          <div class="step-num">3</div>
+          <h3>Export anywhere</h3>
+          <p>Download in 9:16, 16:9, or 1:1 — ready for Shorts, YouTube, Reels, or TikTok, with subtitles included.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section class="section" id="showcase">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Showcase</span>
+        <h2>One workspace for every format</h2>
+        <p>Create a single video, repurpose a long one into shorts, or queue a whole batch — all from the same place.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card" data-reveal>
+          <h3>Create</h3>
+          <p>Pick a video type and aspect ratio, choose a voice and visual style, and generate — with live progress tracking.</p>
+        </div>
+        <div class="feature-card" data-reveal="1">
+          <h3>Library</h3>
+          <p>Every video, image, and audio clip you generate lands here automatically, organized and searchable by category.</p>
+        </div>
+        <div class="feature-card" data-reveal="2">
+          <h3>Mass Produce</h3>
+          <p>Paste a list of topics and walk away — come back to a finished batch, downloadable as a single ZIP.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use cases -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Who it's for</span>
+        <h2>Built for anyone who needs video, often</h2>
+      </div>
+      <div class="usecase-row" data-reveal>
+        <span class="usecase-chip">Content creators</span>
+        <span class="usecase-chip">Faceless channels</span>
+        <span class="usecase-chip">Marketing teams</span>
+        <span class="usecase-chip">Educators</span>
+        <span class="usecase-chip">Agencies</span>
+        <span class="usecase-chip">Social media managers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple credit packs. No subscription.</h2>
+        <p>Buy credits once, use them whenever you like. They don't expire. New accounts get free credits to try everything, and every account gets 6 more free credits every day for our free tools.</p>
+      </div>
+      <div class="price-grid" data-reveal>
+        <div class="price-card">
+          <div class="price-name">Starter</div>
+          <div class="price-amount">$4.99</div>
+          <div class="price-credits">100 credits</div>
+          <div class="price-sub">About 7 one-minute videos with a premium voice, or about 50 with a standard voice</div>
+          <a href="#" data-app-link class="btn btn-secondary">Get started</a>
+        </div>
+        <div class="price-card featured">
+          <span class="price-badge">Most popular</span>
+          <div class="price-name">Popular</div>
+          <div class="price-amount">$19.99</div>
+          <div class="price-credits">550 credits</div>
+          <div class="price-sub">About 39 premium-voice videos, or about 275 standard · better value</div>
+          <a href="#" data-app-link class="btn btn-primary">Get started</a>
+        </div>
+        <div class="price-card">
+          <div class="price-name">Pro</div>
+          <div class="price-amount">$49.99</div>
+          <div class="price-credits">1,500 credits</div>
+          <div class="price-sub">About 107 premium-voice videos, or about 750 standard · best value</div>
+          <a href="#" data-app-link class="btn btn-secondary">Get started</a>
+        </div>
+      </div>
+
+      <div class="cost-table" data-reveal>
+        <h3>What things cost</h3>
+        <div class="cost-row"><span>A finished video with a standard voice and stock footage (script, voice, visuals, captions)</span><strong>2 credits — or free (see below)</strong></div>
+        <div class="cost-row"><span>Premium voice narration, per minute (Best / Fast quality)</span><strong>12 / 6 credits</strong></div>
+        <div class="cost-row"><span>Each AI-generated image used as a scene in a video</span><strong>2 credits</strong></div>
+        <div class="cost-row"><span>AI-composed background music, per minute of video</span><strong>12 credits</strong></div>
+        <div class="cost-row"><span>An AI image on its own</span><strong>3 credits</strong></div>
+        <div class="cost-row"><span>An AI video clip, 5 seconds (standard / HD)</span><strong>12 / 24 credits</strong></div>
+        <div class="cost-row"><span>A photo slideshow video</span><strong>2 credits</strong></div>
+        <div class="cost-row"><span>Translate &amp; dub a video, per minute (premium / standard voice)</span><strong>12 / 4 credits</strong></div>
+        <div class="cost-row"><span>Each short cut from a long video</span><strong>5 credits</strong></div>
+        <div class="cost-row"><span>AI thumbnail</span><strong>4 credits</strong></div>
+        <div class="cost-row"><span>Image upscale / background removal</span><strong>2 / 4 credits</strong></div>
+        <div class="cost-row"><span>Narration audio only, per minute (premium / standard voice)</span><strong>12 / 1 credit</strong></div>
+        <div class="cost-row"><span>Sound effect</span><strong>4 credits</strong></div>
+        <div class="cost-row"><span>Noise removal, per minute of audio</span><strong>12 credits</strong></div>
+      </div>
+      <div class="cost-table" data-reveal>
+        <h3>Examples</h3>
+        <div class="cost-row"><span>1-minute video, premium voice (Best) &mdash; 2 + 12</span><strong>14 credits</strong></div>
+        <div class="cost-row"><span>1-minute video, premium voice (Fast) &mdash; 2 + 6</span><strong>8 credits</strong></div>
+        <div class="cost-row"><span>3-minute video, premium voice (Best) &mdash; 2 + 36</span><strong>38 credits</strong></div>
+        <div class="cost-row"><span>Basic video: standard voice, stock footage, up to 60 seconds</span><strong>2 credits (your free daily credits cover it)</strong></div>
+      </div>
+      <p class="price-note">
+        Prices are in US dollars; taxes are added at checkout where required. Payments are handled securely by our payment provider — we never see your card details.
+        The exact credit cost of each action is shown in the app before you press the button, and credits for anything that fails are returned automatically. <strong>Free daily credits:</strong> every account gets 10 free credits each day. They can be spent on the tools that cost us almost nothing to run &mdash; Basic videos, photo slideshows, standard-voice audio and translation, and shorts &mdash; never on premium voices, AI images or AI video. Unused free credits don't carry over, and we may change or stop them at any time.
+        Unused packs can be refunded within 14 days — see the <a href="/refund/" style="text-decoration:underline">Refund Policy</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- seo:explore -->
+  <section class="section" id="use-cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Explore</span>
+        <h2>What you can make with Quorvid</h2>
+        <p>Pick a goal and see how Quorvid handles it.</p>
+      </div>
+      <div class="related-grid">
+      <a class="related-card" href="/text-to-video/"><strong>Text to video</strong><span>Type a topic or paste a script and get a finished, narrated, captioned video.</span></a>
+      <a class="related-card" href="/faceless-video-generator/"><strong>Faceless videos</strong><span>Make channel-ready videos with no camera, no face and no editing timeline.</span></a>
+      <a class="related-card" href="/youtube-shorts-generator/"><strong>YouTube Shorts maker</strong><span>Vertical 9:16 videos with word-by-word captions, ready for Shorts, Reels and TikTok.</span></a>
+      <a class="related-card" href="/urdu-video-generator/"><strong>Urdu video generator</strong><span>Urdu narration and correctly shaped right-to-left captions, built in.</span></a>
+      <a class="related-card" href="/ai-video-dubbing/"><strong>Video translator &amp; dubbing</strong><span>Re-voice a video in another language and keep the visuals in step.</span></a>
+      <a class="related-card" href="/long-video-to-shorts/"><strong>Long video to Shorts</strong><span>Cut a long video into short vertical clips built around the best moments.</span></a>
+      <a class="related-card" href="/ai-voiceover-generator/"><strong>AI voiceover generator</strong><span>Turn any script into narration with free standard voices or premium voices.</span></a>
+      <a class="related-card" href="/ai-thumbnail-maker/"><strong>AI thumbnail maker</strong><span>Make a YouTube thumbnail from your video&#x27;s best frame or an AI background.</span></a>
+      <a class="related-card" href="/bulk-video-generator/"><strong>Bulk video generator</strong><span>Queue up to 50 videos from a list of topics or scripts and download them as one ZIP.</span></a>
+      <a class="related-card" href="/how-it-works/"><strong>How Quorvid works</strong><span>Watch a one-minute demo: type a topic, pick a voice, get a finished video.</span></a>
+      <a class="related-card" href="/connect-claude/"><strong>Use Quorvid with Claude</strong><span>Ask Claude or another AI assistant to make videos with your account, with a spending limit you control.</span></a>
+    </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions, answered</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <button class="faq-question" aria-expanded="true">
+            Do I need any other accounts or API keys?
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><p>No. Quorvid is one account: sign in with Google, use your free credits, and buy a credit pack when you need more. Voices, visuals and AI generation are all included — there's nothing else to sign up for.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I use my own script instead of generating one?
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><p>Yes — paste your own script directly and Quorvid handles voiceover, visuals, and captions around it instead of writing one for you.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What video lengths and formats are supported?
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><p>Any length — longer scripts are automatically written and assembled in chunks. Export in 9:16 (Shorts/Reels), 16:9 (YouTube), or 1:1 (feed posts), and render extra ratios from the same job.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Which languages does the voiceover support?
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><p>75 languages, including right-to-left scripts like Urdu and Arabic — with visuals automatically retimed to match the translated narration.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I batch-generate more than one video at a time?
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><p>Yes — Mass Produce takes a list of up to 50 topics or scripts and renders them all, downloadable together as a single ZIP once finished.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA banner -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner" data-reveal>
+        <h2>Ready to make your first video?</h2>
+        <p>Start with free credits — no subscription, no editing software.</p>
+        <div class="hero-actions">
+          <a href="#" data-app-link class="btn btn-primary btn-lg">Start creating — free credits</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3,7.5 L3,3 L7.5,3" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,3 L21,3 L21,7.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3,16.5 L3,21 L7.5,21" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,21 L21,21 L21,16.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><polygon points="9.5,8.3 9.5,15.7 16.7,12" fill="#fff"/></svg></span>Quorvid</a>
+        <p>Turn any idea into a finished, narrated video — script, voice, visuals, and captions, generated automatically.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#how-it-works">How it works</a></li>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Use cases</h4>
+          <ul>
+            <li><a href="/text-to-video/">Text to video</a></li>
+            <li><a href="/faceless-video-generator/">Faceless videos</a></li>
+            <li><a href="/youtube-shorts-generator/">YouTube Shorts maker</a></li>
+            <li><a href="/urdu-video-generator/">Urdu video generator</a></li>
+            <li><a href="/ai-video-dubbing/">Video translator &amp; dubbing</a></li>
+            <li><a href="/long-video-to-shorts/">Long video to Shorts</a></li>
+            <li><a href="/ai-voiceover-generator/">AI voiceover generator</a></li>
+            <li><a href="/ai-thumbnail-maker/">AI thumbnail maker</a></li>
+            <li><a href="/bulk-video-generator/">Bulk video generator</a></li>
+            <li><a href="/how-it-works/">How Quorvid works</a></li>
+            <li><a href="/connect-claude/">Use Quorvid with Claude</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="#" data-app-link>Sign in</a></li>
+            <li><a href="#" data-app-link>Get started</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/refund/">Refund Policy</a></li>
+            <li><a href="mailto:support@quorvid.com">Contact support</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Quorvid</span>
+      <span>Based in Pakistan</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/config.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to Add Captions to Videos: Burned-in vs SRT | Quorvid</title>
+<meta name="description" content="Why captions help, the difference between burned-in captions and subtitle files (.srt, .vtt), and how to get accurate word-by-word captions." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0d14" />
+<link rel="canonical" href="https://quorvid.com/guides/how-to-add-captions-to-videos/" />
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Quorvid" />
+<meta property="og:title" content="How to Add Captions to Videos: Burned-in vs SRT | Quorvid" />
+<meta property="og:description" content="Why captions help, the difference between burned-in captions and subtitle files (.srt, .vtt), and how to get accurate word-by-word captions." />
+<meta property="og:url" content="https://quorvid.com/guides/how-to-add-captions-to-videos/" />
+<meta property="og:image" content="https://quorvid.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How to Add Captions to Videos: Burned-in vs SRT | Quorvid" />
+<meta name="twitter:description" content="Why captions help, the difference between burned-in captions and subtitle files (.srt, .vtt), and how to get accurate word-by-word captions." />
+<meta name="twitter:image" content="https://quorvid.com/assets/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://quorvid.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://quorvid.com/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to add captions to a video",
+      "item": "https://quorvid.com/guides/how-to-add-captions-to-videos/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between .srt and .vtt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both are plain subtitle formats with timings. SRT is the most widely supported, and VTT is common on the web."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I burn captions in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For Shorts, Reels and TikTok, yes. For longer YouTube videos, uploading a subtitle file is often better."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add captions to a video I already have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quorvid adds captions to videos it makes, including clips cut with Shorts from video and dubbed videos. Uploaded videos are transcribed when you use those tools."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to add captions to a video",
+  "description": "Why captions help, the difference between burned-in captions and subtitle files (.srt, .vtt), and how to get accurate word-by-word captions.",
+  "datePublished": "2026-10-25",
+  "dateModified": "2026-10-25",
+  "mainEntityOfPage": "https://quorvid.com/guides/how-to-add-captions-to-videos/",
+  "image": "https://quorvid.com/assets/og-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Quorvid",
+    "url": "https://quorvid.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Quorvid",
+    "url": "https://quorvid.com"
+  }
+}
+</script>
+  <script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3,7.5 L3,3 L7.5,3" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,3 L21,3 L21,7.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3,16.5 L3,21 L7.5,21" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,21 L21,21 L21,16.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><polygon points="9.5,8.3 9.5,15.7 16.7,12" fill="#fff"/></svg></span>Quorvid</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" data-app-link class="btn btn-ghost">Sign in</a>
+      <a href="#" data-app-link class="btn btn-primary">Get started</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="legal page">
+  <div class="container legal-wrap">
+    <article>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a> <span aria-hidden="true">/</span> <span>How to add captions to a video</span></nav>
+      <span class="eyebrow">Guide</span>
+      <h1>How to add captions to a video</h1>
+      <p class="legal-lead">Captions make a video easier to follow in a noisy room, with the sound off, or in a second language. Here is how the main options work and how to pick one.</p>
+      <div class="page-actions"><a href="#" data-app-link class="btn btn-primary">Start creating — free credits</a><a href="/#pricing" class="btn btn-secondary">See pricing</a></div>
+
+      <h2>Why captions matter</h2>
+      <ul>
+        <li>Many people watch with the sound off, especially on a phone in public.</li>
+        <li>They help viewers who are deaf or hard of hearing.</li>
+        <li>They make it easier to follow fast speech or an unfamiliar accent.</li>
+        <li>Text on screen can keep attention on a short video.</li>
+      </ul>
+
+      <h2>Burned-in captions vs subtitle files</h2>
+      <p><strong>Burned-in (open) captions</strong> are part of the picture. They always show, look the same on every platform and can be styled, but viewers can't turn them off. These are the usual choice for Shorts, Reels and TikTok.</p>
+      <p><strong>Subtitle files</strong> (.srt or .vtt) are separate text files with timings. Viewers can switch them on and off, and platforms such as YouTube let you upload them in several languages. These suit longer videos.</p>
+      <p>Quorvid gives you both: captions burned into the video, plus .srt and .vtt files for upload.</p>
+
+      <h2>Make captions easy to read</h2>
+      <ul>
+        <li>Use a large, clear font with strong contrast against the picture.</li>
+        <li>Keep each line short, about one short phrase at a time.</li>
+        <li>Keep captions inside the safe area so app buttons don't cover them.</li>
+        <li>Highlight each word as it's spoken if you want a lively, karaoke-style look.</li>
+      </ul>
+
+      <h2>Get the timing right</h2>
+      <p>Captions only work if they match the voice. Quorvid takes the timing from the voice itself, so every word is timed to the narration. For uploaded videos, it transcribes the speech with word-level timing first.</p>
+
+      <h2>Check before you publish</h2>
+      <p>Automatic transcription can miss names, brand words and unusual terms. Watch the video once with captions on and fix anything that is wrong.</p>
+
+      <h2>Right-to-left languages</h2>
+      <p>Languages such as Urdu and Arabic need letters joined and text flowing from right to left. Quorvid builds those captions correctly. Read more on the <a href="/urdu-video-generator/">Urdu video generator</a> page.</p>
+
+      <h2>Three styles in Quorvid</h2>
+      <p><strong>Bold</strong> (large, highlights each word), <strong>Minimal</strong> (smaller, thin outline) and <strong>Classic</strong> (plain subtitle bar). Switch between them with one setting when you create a video.</p>
+
+      <h2>Frequently asked questions</h2>
+    <div class="faq-list page-faq">
+      <div class="faq-item open">
+        <button class="faq-question" aria-expanded="true">
+          What is the difference between .srt and .vtt?
+          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Both are plain subtitle formats with timings. SRT is the most widely supported, and VTT is common on the web.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Should I burn captions in?
+          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>For Shorts, Reels and TikTok, yes. For longer YouTube videos, uploading a subtitle file is often better.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can I add captions to a video I already have?
+          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Quorvid adds captions to videos it makes, including clips cut with Shorts from video and dubbed videos. Uploaded videos are transcribed when you use those tools.</p></div>
+      </div>
+    </div>
+      <h2>Related</h2>
+    <div class="related-grid">
+      <a class="related-card" href="/youtube-shorts-generator/"><strong>YouTube Shorts maker</strong><span>Vertical 9:16 videos with word-by-word captions, ready for Shorts, Reels and TikTok.</span></a>
+      <a class="related-card" href="/long-video-to-shorts/"><strong>Long video to Shorts</strong><span>Cut a long video into short vertical clips built around the best moments.</span></a>
+      <a class="related-card" href="/urdu-video-generator/"><strong>Urdu video generator</strong><span>Urdu narration and correctly shaped right-to-left captions, built in.</span></a>
+    </div>
+    </article>
+  </div>
+</main>
+
+<section class="section"><div class="container"><div class="cta-banner">
+  <h2>Ready to make your first video?</h2>
+  <p>Start with free credits — no subscription, no editing software.</p>
+  <div class="hero-actions"><a href="#" data-app-link class="btn btn-primary btn-lg">Start creating — free credits</a><a href="/#pricing" class="btn btn-secondary btn-lg">See pricing</a></div>
+</div></div></section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3,7.5 L3,3 L7.5,3" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,3 L21,3 L21,7.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3,16.5 L3,21 L7.5,21" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5,21 L21,21 L21,16.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><polygon points="9.5,8.3 9.5,15.7 16.7,12" fill="#fff"/></svg></span>Quorvid</a>
+        <p>Turn any idea into a finished, narrated video — script, voice, visuals, and captions, generated automatically.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#how-it-works">How it works</a></li>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Use cases</h4>
+          <ul>
+            <li><a href="/text-to-video/">Text to video</a></li>
+            <li><a href="/faceless-video-generator/">Faceless videos</a></li>
+            <li><a href="/youtube-shorts-generator/">YouTube Shorts maker</a></li>
+            <li><a href="/urdu-video-generator/">Urdu video generator</a></li>
+            <li><a href="/ai-video-dubbing/">Video translator &amp; dubbing</a></li>
+            <li><a href="/long-video-to-shorts/">Long video to Shorts</a></li>
+            <li><a href="/ai-voiceover-generator/">AI voiceover generator</a></li>
+            <li><a href="/ai-thumbnail-maker/">AI thumbnail maker</a></li>
+            <li><a href="/bulk-video-generator/">Bulk video generator</a></li>
+            <li><a href="/how-it-works/">How Quorvid works</a></li>
+            <li><a href="/connect-claude/">Use Quorvid with Claude</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="#" data-app-link>Sign in</a></li>
+            <li><a href="#" data-app-link>Get started</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/refund/">Refund Policy</a></li>
+            <li><a href="mailto:support@quorvid.com">Contact support</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Quorvid</span>
+      <span>Based in Pakistan</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/config.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>

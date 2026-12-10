@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.log
+*.db
+*.sqlite*
+backend/storage/
+backups/
+exports/
+*.pem
+*.key
