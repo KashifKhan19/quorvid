@@ -729,3 +729,7 @@ What the app does instead, and why each piece is safe:
   a stand-in upload, so its old burned-in English captions were visually
   overlapping the new Urdu ones. Documented as a real limitation for
   arbitrary third-party uploads in the Translate tab's UI.)
+
+## How it was built
+
+Built by Kashif Khan with AI assistance (Claude Code). I designed the features and architecture, directed the build, tested it and deployed it to a server myself.
